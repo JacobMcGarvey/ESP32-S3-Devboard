@@ -4,3 +4,4 @@ _autosave-*
 *.kicad_prl
 *.lck
 fp-info-cache
+*data/backups

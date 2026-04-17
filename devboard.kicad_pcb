@@ -4318,7 +4318,7 @@
 		(path "/dd3bc0bc-270f-4844-927d-b49cda91de08")
 		(sheetname "/")
 		(sheetfile "devboard.kicad_sch")
-		(attr smd exclude_from_bom)
+		(attr smd)
 		(fp_line
 			(start -9 -15.75)
 			(end -9 -9)
